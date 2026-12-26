@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'al.amtech.run'
+    compileSdk 35
+    defaultConfig { applicationId 'al.amtech.run'; minSdk 24; targetSdk 34; versionCode 1; versionName '1.0' }
+}
